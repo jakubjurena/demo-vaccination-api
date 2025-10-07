@@ -1,0 +1,28 @@
+[
+  {
+    "id": 1,
+    "cs": {
+      "title": "Covid-19",
+      "date": "2025-03-15",
+      "description": "Přeočkování je doporučeno každé 3 roky."
+    },
+    "en": {
+      "title": "Covid-19",
+      "date": "2025-03-15",
+      "description": "Booster vaccination is recommended every 3 years."
+    }
+  },
+  {
+    "id": 2,
+    "cs": {
+      "title": "Tetanus",
+      "date": "2025-03-20",
+      "description": "Ideální dobou k očkování proti chřipce je říjen až prosinec."
+    },
+    "en": {
+      "title": "Tetanus",
+      "date": "2025-03-20",
+      "description": "The ideal time for flu vaccination is from October to December."
+    }
+  }
+]

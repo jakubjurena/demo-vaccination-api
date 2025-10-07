@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "cs": {
+      "doseNumber": 1,
+      "date": "2025-03-15",
+      "name": "Dávka Covid-19",
+      "notes": "Pacient neprojevoval žádné vedlejší účinky"
+    },
+    "en": {
+      "doseNumber": 1,
+      "date": "2025-03-15",
+      "name": "Dose Covid-19",
+      "notes": "Patient showed no adverse reactions"
+    }
+  },
+  {
+    "id": 2,
+    "cs": {
+      "doseNumber": 2,
+      "date": "2025-03-20",
+      "name": "Dávka Tetanus",
+      "notes": "Pacient neprojevoval žádné vedlejší účinky"
+    },
+    "en": {
+      "doseNumber": 2,
+      "date": "2025-03-20",
+      "name": "Dose Tetanus",
+      "notes": "Patient showed no adverse reactions"
+    }
+  }
+]
